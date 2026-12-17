@@ -30,6 +30,8 @@ RUN if [ "$(uname -m)" = "aarch64" ]; then \
 
 FROM debian:trixie-slim
 
+LABEL io.modelcontextprotocol.server.name="io.github.neksand/sonolytica"
+
 RUN apt-get update \
     && apt-get install -y --no-install-recommends ffmpeg ca-certificates \
         libgomp1 libstdc++6 \

@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.neksand/sonolytica",
+  "title": "SONOLYTICA",
+  "description": "Local, citable media documents for AI agents: speech, speakers, OCR, video, captions.",
+  "repository": {
+    "url": "https://github.com/Neksand/sonolytica",
+    "source": "github"
+  },
+  "version": "0.2.6",
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/neksand/sonolytica:v0.2.6",
+      "transport": {
+        "type": "stdio"
+      },
+      "packageArguments": [
+        {
+          "type": "positional",
+          "value": "mcp"
+        }
+      ]
+    }
+  ]
+}
